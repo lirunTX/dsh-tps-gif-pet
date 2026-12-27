@@ -1,0 +1,40 @@
+{
+  "name": "dsh-tps-gif-pet",
+  "version": "0.2.7",
+  "description": "DSH 输入框旁的小鱼挂件：实时 TPS 驱动摇尾倍率，四形态（待机/白色/蓝色环境光/橙色残影），可拖动左右吸附翻转，控制台可调放大，左键互动整圈旋转+上方白底梗气泡，右键控制室",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "lirunTX",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lirunTX/dsh-tps-gif-pet.git"
+  },
+  "homepage": "https://github.com/lirunTX/dsh-tps-gif-pet#readme",
+  "bugs": {
+    "url": "https://github.com/lirunTX/dsh-tps-gif-pet/issues"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "install.ps1",
+    "安装.cmd"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop-pet",
+    "tps",
+    "deepseek"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
